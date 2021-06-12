@@ -24,10 +24,10 @@ Replace `Classname` with yours (i.e "Lockpick")
 
 ### How do I give the player a gun with attachments ? 
 ```
-	EntityAI gun = player.GetInventory().CreateInInventory("AKM");							// Weapon
-	gun.GetInventory().CreateAttachment("AK_RailHndgrd");								// Weapon Attachment 
-	ItemBase gunlight = gun.GetInventory().CreateAttachment("UniversalLight");					// Weapon Attachment (Universal Light)
-	gunlight.GetInventory().CreateAttachment("Battery9V");								// Add battery to Universal Light
-	addMags(player, "Mag_AKM_30Rnd", 4);										// Magazines
+	EntityAI gun = player.GetInventory().CreateInInventory("AKM");	
+	gun.GetInventory().CreateAttachment("AK_RailHndgrd");		 
+	ItemBase gunlight = gun.GetInventory().CreateAttachment("UniversalLight");	
+	gunlight.GetInventory().CreateAttachment("Battery9V");			
+	addMags(player, "Mag_AKM_30Rnd", 4);
 ```
 This example is already included in the config files.
