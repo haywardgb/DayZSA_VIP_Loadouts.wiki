@@ -9,7 +9,15 @@ After: `player.GetInventory().CreateInInventory(knifeArray.GetRandomElement());`
 Replace `Classname` with yours (i.e "Lockpick")
 
 ### How do I add x number of classname ? (stackable items) 
+```
+	ItemBase rags = player.GetInventory().CreateInInventory("Rag"); 
+	rags.SetQuantity(4);
+```
+`rags` can be anything you want, but it must match the name on the second line (Not to be confused with the classname Rag)
 
-Look through the config for the `Rags` example and the `addMags` example.
-
-
+### How do I add an inventory item with an attachment ?
+```
+	ItemBase light = player.GetInventory().CreateInInventory("Flashlight");
+	light.GetInventory().CreateAttachment("Battery9V");
+```
+`light` can be anything you want, but it must match the name on the second line. 
