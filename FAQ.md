@@ -13,7 +13,7 @@ Replace `Classname` with yours (i.e "Lockpick")
 	ItemBase rags = player.GetInventory().CreateInInventory("Rag"); 
 	rags.SetQuantity(4);
 ```
-`rags` can be anything you want, but it must match the name on the second line (Not to be confused with the classname Rag)
+`rags` can be anything you want, but it must match the name on the second line.
 
 ### How do I add an inventory item with an attachment ?
 ```
