@@ -21,3 +21,13 @@ Replace `Classname` with yours (i.e "Lockpick")
 	light.GetInventory().CreateAttachment("Battery9V");
 ```
 `light` can be anything you want, but it must match the name on the second line. 
+
+### How do I give the player a gun with attachments ? 
+```
+	EntityAI gun = player.GetInventory().CreateInInventory("AKM");							// Weapon
+	gun.GetInventory().CreateAttachment("AK_RailHndgrd");								// Weapon Attachment 
+	ItemBase gunlight = gun.GetInventory().CreateAttachment("UniversalLight");					// Weapon Attachment (Universal Light)
+	gunlight.GetInventory().CreateAttachment("Battery9V");								// Add battery to Universal Light
+	addMags(player, "Mag_AKM_30Rnd", 4);										// Magazines
+```
+This example is already included in the config files.
