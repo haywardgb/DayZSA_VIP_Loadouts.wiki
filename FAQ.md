@@ -8,6 +8,16 @@ Add this line: `player.GetInventory().CreateInInventory("Classname");`
 After: `player.GetInventory().CreateInInventory(knifeArray.GetRandomElement());`  
 Replace `Classname` with yours (i.e "Lockpick")
 
+### How do I add another random TStringArray?
+
+After: `ref TStringArray meleeArray = {"FirefighterAxe"};`  
+Add:
+```
+	ref TStringArray myrandomnameArray = {"Classname1","Classname2","etc"};
+	player.GetInventory().CreateInInventory(myrandomnameArray.GetRandomElement());
+``` 
+`myrandomnameArray` can be whatever you want to call it, but it must match the Array name on the second line.
+
 ### How do I add x number of classname ? (stackable items) 
 ```
 	ItemBase rags = player.GetInventory().CreateInInventory("Rag"); 
