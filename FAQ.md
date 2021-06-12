@@ -40,3 +40,9 @@ Add:
 	gunlight.GetInventory().CreateAttachment("Battery9V");			
 ```
 This example is already included in the config files.
+
+### How can I set a chance that the user won't spawn with a Hat ? (for example)
+```
+        ref TStringArray hatArray = {"BaseballCap_CMMG_Pink","","","BaseballCap_Blue","",""};
+```
+Empty quotes will spawn nothing, so in this example there are 4 in 6 chances of spawning without a hat.
