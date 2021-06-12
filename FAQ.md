@@ -1,6 +1,6 @@
 ### How do I add more Loadouts? 
 
-That's beyond the scope of my FREE support. However, you can take a look at the `init.c.merge-other-maps` file in the root of my repository and figure it out from there. If you have a basic understanding of coding/scripting then you'll be okay. The part where you need to be careful is the loadout code block and the `if else` statement.
+That's beyond the scope of my FREE support or this Wiki. However, you can take a look at the `init.c.merge-other-maps` file in the root of my repository and figure it out from there. If you have a basic understanding of coding/scripting then you'll be okay. The part where you need to be careful is the loadout code block and the `if else` statement.
 
 ### How do I add x_classname to a loadout?
 
