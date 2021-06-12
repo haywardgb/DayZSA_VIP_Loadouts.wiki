@@ -28,6 +28,5 @@ Replace `Classname` with yours (i.e "Lockpick")
 	gun.GetInventory().CreateAttachment("AK_RailHndgrd");		 
 	ItemBase gunlight = gun.GetInventory().CreateAttachment("UniversalLight");	
 	gunlight.GetInventory().CreateAttachment("Battery9V");			
-	addMags(player, "Mag_AKM_30Rnd", 4);
 ```
 This example is already included in the config files.
